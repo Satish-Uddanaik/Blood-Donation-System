@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # BloodLink – Blood Donation Management System
 
  ## A full-stack web application that connects donors and hospitals for efficient blood donation booking, request management, and blood stock monitoring.Built using React, Spring Boot, and MySQL.
@@ -187,3 +188,6 @@ npm run dev
 
  
 
+=======
+# Blood-Donation-System
+>>>>>>> 83aa56a81869ea6120730bce19268f7d43daf0c3
